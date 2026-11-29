@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Hasib Hossain — Cybersecurity Specialist | Ethical Hacker | Web Security Specialist" width="100%" />
+  <img src="./assets/cover-banner.jpg" alt="Hasib Hossain — Cybersecurity &amp; Web Security Specialist | Ethical Hacker" width="100%" />
 </p>
 
 <p align="center">
